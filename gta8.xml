@@ -6,7 +6,6 @@
   <project path="device/samsung/gta8wifi" name="Zoro-15/android_device_samsung_gta8wifi" revision="LineageOS-24" remote="github" />
   <project path="device/samsung/gta8" name="Zoro-15/android_device_samsung_gta8common" revision="LineageOS-24" remote="github" />
 
-  <!-- Kernel Source -->
-  <project path="kernel/samsung/gta8wifi" name="ismail-demirbas/TabA8-Extended-Kernel" revision="main" remote="github" />
-  <project path="kernel/samsung/gta8" name="ismail-demirbas/TabA8-Extended-Kernel" revision="main" remote="github" />
+  <!-- Kernel Source (cloned once to avoid duplicate Android.mk module collisions) -->
+  <project path="kernel/samsung/gta8-extended" name="ismail-demirbas/TabA8-Extended-Kernel" revision="main" remote="github" clone-depth="1" />
 </manifest>
