@@ -30,3 +30,11 @@ CLOVER_MAINTAINER ?= Zoro-15
 TARGET_ENABLE_BLUR := false
 
 BUILD_FINGERPRINT := samsung/gta8wifixx/gta8wifi:14/UP1A.231005.007/X200XXS6DYG6:user/release-keys
+
+# Debloat non-essential packages
+PRODUCT_PACKAGES_REMOVE += \
+    LiveWallpapersPicker \
+    BookmarkProvider \
+    DeviceAsWebcam \
+    PhotoTable \
+    BasicDreams
